@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primerica Life Insurance — Lila Vela Martinez</title>
+<meta name="description" content="Primerica term life insurance, in plain English, with a form to request a callback from advisor Lila Vela Martinez.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">LV</span><span>Lila Vela Martinez</span></div>
+    <a class="header-cta" href="#request">Request a callback</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO: centered editorial -->
+  <section class="hero">
+    <div class="wrap hero-center">
+      <p class="pill">Life insurance, in plain English</p>
+      <h1>If something happened to you, <span class="accent-underline">life insurance protects them.</span></h1>
+      <p class="lede">Term life insurance is straightforward: you choose an amount and a number of years, and if you pass away during that time, the policy pays your family. Primerica specializes in term coverage — the basics are below, and Lila can help you work out what your family needs.</p>
+      <div class="hero-actions">
+        <a class="btn btn-blue" href="tel:+14082235769">Call Lila Vela Martinez · (408) 223-5769</a>
+        <a class="btn btn-outline" href="sms:+14082235769">Text her instead</a>
+      </div>
+      <figure class="hero-art">
+        <img src="hero-advisor.webp" alt="Illustration of a blonde advisor in a soft sage-green blazer showing a client a laptop with a rising chart, seated at a table in a bright office with plants on the shelves and by the window" width="1080" height="720">
+        <figcaption>Your advisor, Lila Vela Martinez, walks you through it — no jargon.</figcaption>
+      </figure>
+      <dl class="stats">
+        <div><dt>Your yearly income is a common starting point for coverage</dt><dd>10–15×</dd></div>
+        <div><dt>Term lengths can run up to — you pick the years</dt><dd>35 yrs</dd></div>
+        <div><dt>Of the benefit goes to the family you name</dt><dd>100%</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-label="Key term life insurance facts">
+    <div class="ticker-track">
+      <span>Protection for a set number of years</span><span>•</span><span>Pays your family if you pass away</span><span>•</span><span>Helps cover the mortgage and the bills</span><span>•</span><span>Usually the most affordable kind of life insurance</span><span>•</span><span>Pure protection — no cash value, no extras</span><span>•</span><span>Primerica specializes in term life insurance</span><span>•</span>
+      <span aria-hidden="true">Protection for a set number of years</span><span aria-hidden="true">•</span><span aria-hidden="true">Pays your family if you pass away</span><span aria-hidden="true">•</span><span aria-hidden="true">Helps cover the mortgage and the bills</span><span aria-hidden="true">•</span><span aria-hidden="true">Usually the most affordable kind of life insurance</span><span aria-hidden="true">•</span><span aria-hidden="true">Pure protection — no cash value, no extras</span><span aria-hidden="true">•</span><span aria-hidden="true">Primerica specializes in term life insurance</span><span aria-hidden="true">•</span>
+    </div>
+  </div>
+
+  <!-- BASICS: numbered rows -->
+  <section class="section" id="basics">
+    <div class="wrap narrow">
+      <h2>The basics</h2>
+      <p class="section-intro">Four things worth knowing before you talk numbers with anyone.</p>
+      <div class="basics-rows">
+        <article class="basic-row"><span class="basic-num">01</span><div><h3>What it is</h3><p>Term life insurance covers you for a set number of years — the term. If you pass away during that term, the policy pays a cash benefit to the people you name. Primerica specializes in this kind: simple, pure protection.</p></div></article>
+        <article class="basic-row"><span class="basic-num">02</span><div><h3>What it pays for</h3><p>Your family decides how to use the money: keep up the mortgage or rent, cover everyday bills, pay off debts, or set aside funds for the kids' education. It's income protection for the people who count on your paycheck.</p></div></article>
+        <article class="basic-row"><span class="basic-num">03</span><div><h3>How much coverage</h3><p>A common starting point is 10 to 15 times your annual income, adjusted for your debts, your children's ages, and what coverage you already have. The estimator below gives you a first number to talk through with Lila.</p></div></article>
+        <article class="basic-row"><span class="basic-num">04</span><div><h3>How long it lasts</h3><p>You choose a term that matches the years your family depends on you most — often until the kids are grown or the mortgage is paid. Term coverage is usually the most affordable way to protect those years.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTIMATOR -->
+  <section class="section estimator" id="estimator">
+    <div class="wrap narrow">
+      <h2>How much might your family need?</h2>
+      <p class="section-intro">Drag the sliders for a first estimate — the years of income your family would need replaced, the debts you'd want cleared, and final expenses.</p>
+      <div class="estimator-box">
+        <label>Your household brings in <output id="incomeOut">$60,000</output> a year
+          <input type="range" id="income" min="20000" max="250000" step="5000" value="60000">
+        </label>
+        <label>Replace that income for <output id="yearsOut">10 years</output>
+          <input type="range" id="years" min="1" max="25" step="1" value="10">
+        </label>
+        <p class="hint">Think until the kids are grown, or until the mortgage years are behind you.</p>
+        <label>Debts you'd want cleared: <output id="debtsOut">$50,000</output>
+          <input type="range" id="debts" min="0" max="500000" step="5000" value="50000">
+        </label>
+        <p class="hint">Mortgage balance, car loans, credit cards — whatever your family would still owe.</p>
+        <div class="estimate-result">
+          <p class="estimate-label">A common starting point</p>
+          <p class="estimate-total" id="estimateTotal">$665,000</p>
+          <p class="estimate-breakdown" id="estimateBreakdown">$600,000 to replace 10 years of income, $50,000 to clear debts, and $15,000 set aside for final expenses.</p>
+          <p class="estimate-legend"><span>Income replaced</span> · <span>Debts cleared</span> · <span>Final expenses</span></p>
+        </div>
+        <p class="fine-print">A rough starting point only — not a quote and not a recommendation. Your real number depends on your family, your budget, and what you already have. That's the conversation Lila has with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="section">
+    <div class="wrap narrow">
+      <h2>Getting covered is simple</h2>
+      <ol class="steps">
+        <li><strong>1. Send the form</strong><span>Name, age, and phone number — that's all it takes to start.</span></li>
+        <li><strong>2. Talk with Lila</strong><span>She works out how much coverage fits your family and your budget.</span></li>
+        <li><strong>3. Apply and get covered</strong><span>Complete the application with Lila's help; once approved, your family is protected for the term you chose.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section class="section form-section" id="request">
+    <div class="wrap narrow">
+      <div class="form-card">
+        <h2>Ask Lila about coverage</h2>
+        <p>Three details and Lila Vela Martinez, financial advisor, will get back to you at the number you give. No policy is started and nothing is charged from this form — it's a request for a conversation.</p>
+        <form id="leadForm" novalidate>
+          <label>Your name
+            <input type="text" id="fullName" name="fullName" autocomplete="name" required placeholder="e.g. Maria Gomez">
+          </label>
+          <label>Your age
+            <input type="number" id="age" name="age" min="18" max="100" required placeholder="e.g. 42">
+          </label>
+          <label>Phone number
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="e.g. (408) 555-0134">
+          </label>
+          <label>Anything Lila should know? (optional)
+            <input type="text" id="note" name="note" placeholder="e.g. Two kids, want to cover the mortgage">
+          </label>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <button class="btn btn-blue" type="submit" id="submitBtn">Request a callback from Lila</button>
+        </form>
+        <p class="fine-print">Your details are saved so Lila can follow up, and emailed to her at lilavelamartinez@gmail.com. After you send you'll also get a one-tap text button addressed to her number, (408) 223-5769.</p>
+        <div id="confirmation" class="confirmation" hidden>
+          <h3 id="confirmHeading"></h3>
+          <p id="confirmBody"></p>
+          <p>To reach her even faster, send her a text at (408) 223-5769 — we've written the first message for you:</p>
+          <p class="confirm-actions">
+            <a class="btn btn-blue" id="textLila" href="sms:+14082235769">Text Lila Vela Martinez now</a>
+            <a class="btn btn-outline" href="tel:+14082235769">Or call (408) 223-5769</a>
+          </p>
+          <p><button class="btn btn-outline" type="button" id="anotherRequest">Send another request</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVISOR CARD -->
+  <section class="section">
+    <div class="wrap narrow">
+      <div class="advisor-card">
+        <span class="brand-mark" aria-hidden="true">LV</span>
+        <h2>Your advisor</h2>
+        <p>Lila Vela Martinez — financial advisor. Questions before you send the form? Reach her directly:</p>
+        <p class="confirm-actions">
+          <a class="btn btn-blue" href="tel:+14082235769">Call (408) 223-5769</a>
+          <a class="btn btn-outline" href="sms:+14082235769">Text (408) 223-5769</a>
+          <a class="btn btn-outline" href="mailto:lilavelamartinez@gmail.com">Email lilavelamartinez@gmail.com</a>
+        </p>
+        <p class="fine-print">Every request sent through the form above is also emailed to Lila at lilavelamartinez@gmail.com, with the name, age, and phone number from the form.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVISOR LIST (keyword-gated) -->
+  <section class="section advisor-section">
+    <div class="wrap narrow">
+      <h2>For Lila Vela Martinez: view callback requests</h2>
+      <p>The list of callback requests is hidden. Enter the keyword to open it.</p>
+      <div id="keywordBox">
+        <label>Keyword
+          <input type="password" id="keywordInput" autocomplete="off" placeholder="Enter the keyword">
+        </label>
+        <button class="btn btn-blue" type="button" id="unlockBtn">Open the list</button>
+        <p class="form-error" id="keywordError" role="alert" hidden>That keyword doesn’t open the list. Please try again.</p>
+      </div>
+      <div id="leadListBox" hidden>
+        <div class="list-head">
+          <h3>Callback requests <span id="leadCount"></span></h3>
+          <button class="btn btn-outline" type="button" id="lockBtn">Lock the list</button>
+        </div>
+        <p class="fine-print">In this public version, requests are saved in this browser only, and emailed to Lila — her inbox is the shared record. The keyword gate is a simple privacy screen, not strong security.</p>
+        <ul id="leadList" class="lead-list"></ul>
+        <p id="noLeads">No callback requests yet. When someone sends the form, their name, age, and phone number will appear here, newest first.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap narrow">
+    <p><strong>Lila Vela Martinez</strong> — Primerica life insurance, (408) 223-5769, lilavelamartinez@gmail.com.</p>
+    <p class="fine-print">Educational information only — not insurance, tax, legal, or investment advice. Life insurance is subject to application and approval, and coverage, terms, and costs vary by person and policy. Talk with Lila Vela Martinez about what fits your family before applying.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
