@@ -1,4 +1,4 @@
-// POST /api/lead — backend for the Primerica callback form.
+// POST /api/lead — backend for the life insurance callback form.
 // Emails the lead to advisor Lila Vela Martinez at lilavelamartinez@gmail.com
 // via FormSubmit (https://formsubmit.co), which needs no API key: the first
 // submission to a new address triggers an activation email to Lila, and she
@@ -28,7 +28,7 @@ module.exports = async (req, res) => {
   }
 
   const text =
-    'New Primerica life insurance callback request\n' +
+    'New life insurance callback request\n' +
     'Name: ' + name + '\n' +
     'Age: ' + age + '\n' +
     'Phone: ' + phone + '\n' +
@@ -43,7 +43,7 @@ module.exports = async (req, res) => {
       body: JSON.stringify({
         name, age: String(age), phone, note,
         message: text,
-        _subject: 'Primerica callback request — ' + name + ' (age ' + age + ')',
+        _subject: 'Life insurance callback request — ' + name + ' (age ' + age + ')',
         _template: 'table',
         _captcha: 'false',
       }),

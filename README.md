@@ -1,10 +1,10 @@
-# Primerica Life Insurance — Lila Vela Martinez
+# Life Insurance — Lila Vela Martinez
 
-A public, GitHub/Vercel copy of Lyla's Primerica life insurance site — basic term life insurance information only, in the centered editorial template with light grey and blue colors.
+A public, GitHub/Vercel copy of Lyla's life insurance site — basic term life insurance information only, in the centered editorial template with light grey and blue colors.
 
 - **Advisor:** Lila Vela Martinez — call or text **(408) 223-5769**, email **lilavelamartinez@gmail.com**
 - **Palette:** light grey background `#eef1f4`, near-white boxes `#fbfcfd`, grey-blue tinted band `#e3e9ee`, blue accents `#3f8fd2`, pale blue `#9cc4e8`, Newsreader display font
-- **Topic:** Primerica term life insurance, just the basics
+- **Topic:** Term life insurance, just the basics
 
 ## What is on the site
 
@@ -23,7 +23,7 @@ The form posts to `POST /api/lead` (a Vercel serverless function in `api/lead.js
 
 **Important first-time step:** FormSubmit sends an activation email to Lila the first time a form is submitted to a new address. Lila must click the activation link in that email before FormSubmit delivers later emails. Until she does, the site honestly reports the email as "pending activation" and tells the visitor to text/call Lila directly. The API returns `email: "sent"`, `"pending-activation"`, or `"failed"` — the page never claims an email was sent when it was not.
 
-The lead is also saved in the visitor's browser (`localStorage`, key `primerica-life-insurance-leads`) as a backup, and shown in the keyword-gated list in that same browser.
+The lead is also saved in the visitor's browser (`localStorage`, key `life-insurance-leads`) as a backup, and shown in the keyword-gated list in that same browser.
 
 ## Limitations vs the Muse version
 

@@ -1,4 +1,4 @@
-// Primerica Life Insurance — public site
+// Life Insurance — public site
 // Form submissions POST to /api/lead (Vercel serverless function), which emails
 // Lila at lilavelamartinez@gmail.com via FormSubmit (no API key). The lead is
 // also saved in this browser (localStorage) as a backup, and the keyword-gated
@@ -8,7 +8,7 @@
   'use strict';
 
   var KEYWORD = 'empowering';
-  var STORAGE_KEY = 'primerica-life-insurance-leads';
+  var STORAGE_KEY = 'life-insurance-leads';
   var ADVISOR_PHONE = '+14082235769';
   var ADVISOR_EMAIL = 'lilavelamartinez@gmail.com';
   var FINAL_EXPENSES = 15000;
@@ -110,7 +110,7 @@
     saveLeads(leads);
     renderLeads();
 
-    var smsBody = 'Hi Lila, I would like to ask about Primerica life insurance. My name is ' + name +
+    var smsBody = 'Hi Lila, I would like to ask about life insurance. My name is ' + name +
       ', I am ' + age + ', and my phone is ' + phone + '. Please call me back.';
     $('textLila').href = 'sms:' + ADVISOR_PHONE + '?&body=' + encodeURIComponent(smsBody);
     form.hidden = true;
